@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Taís Dias, desenvolvedora Frontend com foco em JavaScript, React e acessibilidade.">
+
+  <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="script.js" defer></script>
+  <title>Taís Dias | Portfólio</title>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navegação principal">
+      <a class="brand" href="index.html" aria-label="Taís Dias QA - página inicial">Taís Dias <span class="qa-brand">QA</span></a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">☰</button>
+      <ul id="menu-principal" class="menu list-none">
+        <li><a href="#sobre-mim" class="nav-color" data-i18n="navAbout">Sobre Mim</a></li>
+        <li><a href="#projectos" class="nav-color" data-i18n="navProjects">Projectos</a></li>
+        <li><a href="#habilidades" class="nav-color" data-i18n="navSkills">Habilidades</a></li>
+        <li><a href="#educacao" class="nav-color" data-i18n="navEducation">Educação</a></li>
+        <li><a href="#hobbies" class="nav-color" data-i18n="navHobbies">Hobbies</a></li>
+        <li><a href="#contactos" class="nav-color" data-i18n="navContact">Contactos</a></li>
+        <li><button id="language-toggle" class="language-toggle" type="button" aria-label="Mudar idioma para inglês" title="Mudar idioma">EN</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="sobre-mim" class="container layout-duas-colunas">
+      <img src="assets/img/tais.jpg" alt="Foto de Taís Dias a sorrir." class="imagens-tais">
+      <article>
+        <h1><span>Taís Dias</span></h1>
+        <h2 class="qa">E se testar software fosse muito além de encontrar defeitos? </h2>
+        <div>
+          <p>Acredito que a qualidade começa com curiosidade, questionamento e com a vontade de compreender <strong>como</strong> e <strong>por que</strong> um sistema se comporta de determinada maneira. É essa mentalidade que levo para cada desafio de QA: investigar, analisar, explorar cenários e olhar para o software também pela perspectiva de quem o utiliza.</p>
+          <p>Este portfólio reúne a minha aprendizagem, prática e evolução na área de Qualidade de Software, com o propósito de contribuir para produtos mais seguros, intuitivos e nos quais os utilizadores possam confiar.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <section id="projectos" class="container">
+      <h2 class="toUpperCase">Meus Projectos</h2>
+      <div class="flex flex-wrap gap-20 projects-list">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="link-none link-color">
+          <figure>
+            <img src="./assets/img/projectos/thumbClassificadorDeTriangulo.png" alt="Imagem do programa Classificador de Triângulo" class="img-projectos">
+            <figcaption>Classificador de Triângulos</figcaption>
+          </figure>
+        </a>
+        <a href="https://github.com/tai-diasl/calcularPLR.git" target="_blank" rel="noopener noreferrer" class="link-none link-color">
+          <figure>
+            <img src="./assets/img/projectos/thumbCalcularPLR.png" alt="Imagem do site da Galeria de Arte" class="img-projectos">
+            <figcaption>Calcular PLR</figcaption>
+          </figure>
+        </a>
+      </div>
+    </section>
+
+    <section class="full-bg-blue">
+      <div class="container">
+
+        <section class="sub-section" id="habilidades">
+          <h2 class="toUpperCase">Habilidades</h2>
+          <section>
+            <div class="skills-grid">
+              <article class="skill-card">
+                <h3 data-i18n="skill1">Testes de Software</h3>
+                <ul>
+                  <li>Testes Manuais</li>
+                  <li>Testes Funcionais</li>
+                  <li>Testes de Regressão</li>
+                  <li>Testes Exploratórios</li>
+                  <li>Testes End-to-End (E2E)</li>
+                  <li>Testes em Aplicações Web</li>
+                  <li>Testes de API</li>
+              </ul>
+              </article>
+              <article class="skill-card">
+                <h3 data-i18n="skill2">Técnicas e Análise de Testes</h3>
+                <ul>
+                  <li>Desenho e elaboração de casos de teste</li>
+                  <li>Partição de Equivalência</li>
+                  <li>Análise de Valor Limite</li>
+                  <li>Tabelas de Decisão</li>
+                  <li>Análise e validação de requisitos</li>
+                  <li>Identificação e reporte de defeitos (Bug Reporting)</li>
+                </ul>
+              </article>
+              <article class="skill-card">
+                <h3 data-i18n="skill3">APIs e Bases de Dados</h3>
+                <ul>
+                  <li>Postman</li>
+                  <li>Testes de API REST</li>
+                  <li>Validação de respostas HTTP</li>
+                  <li>Validação de dados</li>
+                  <li>SQL</li>
+                  <li>Consultas SQL</li>
+                </ul>
+              </article>
+              <article class="skill-card">
+                <h3 data-i18n="skill4">Desenvolvimento e Tecnologias</h3>
+                <ul>
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                  <li>Lógica de Programação</li>
+                  <li>Git / Versionamento de Código</li>
+                </ul>
+              </article>
+            </div>
+          </section>
+        </section>
+
+        <h2 class="toUpperCase" id="educacao">Educação</h2>
+        <div class="sub-section">
+          <h3 class="margin-bottom-titulo toUpperCase" data-i18n="academicTitle">Formação Académica</h3>
+          <ol class="list-none">
+            <li class="lista-margem">
+                <p>
+                  [2026 - 2028]<br>
+                  <a href="https://www.linkedin.com/posts/taisadiasl_mestrado-iscte-tech-activity-7447554589073096704-kMP5?utm_source=share&utm_medium=member_desktop&rcm=ACoAADZU9_IBpXgjfXOYH3EFd0Pks8IdEp_6zPM" target="_blank" rel="noopener noreferrer" class="link-white">Mestranda em Informática e Gestão</a><br>
+                  Instituto Universitário de Lisboa - ISCTE
+                </p>
+            </li>
+            <li class="lista-margem">
+                <p>
+                  [2026 - 2027]<br>
+                  <a href="https://www.linkedin.com/in/taisadiasl/overlay/Education/1207898227/treasury/?profileId=ACoAADZU9_IBpXgjfXOYH3EFd0Pks8IdEp_6zPM" target="_blank" rel="noopener noreferrer" class="link-white">Pós-graduanda em Engenharia de Qualidade e Teste de Software</a><br>
+                  Pontifícia Universidade Católica de Minas Gerais - PUC Minas
+                </p>
+            </li>
+            <li class="lista-margem">
+                <p>
+                  [2025 - 2026]<br>
+                  <a href="https://www.linkedin.com/in/taisadiasl/overlay/Education/1191150948/treasury/?profileId=ACoAADZU9_IBpXgjfXOYH3EFd0Pks8IdEp_6zPM" target="_blank" rel="noopener noreferrer" class="link-white">Desenvolvimento Frontend - JavaScript</a><br>
+                  Programa UPskill, em parceria com a Faculdade de Ciências da Universidade de Lisboa
+                </p>
+            </li>
+            <li class="lista-margem">
+              <p>
+                [2022 – 2025]<br>
+                <a href="https://www.linkedin.com/posts/taisadiasl_diploma-de-an%C3%A1lise-e-desenvolvimento-de-sistemas-activity-7434584114730700800-Ol7d?utm_source=share&utm_medium=member_desktop&rcm=ACoAADZU9_IBpXgjfXOYH3EFd0Pks8IdEp_6zPM" target="_blank" rel="noopener noreferrer" class="link-white">Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas</a><br>
+                Centro Universitário Internacional - UNINTER
+              </p>
+            </li>
+            <li class="lista-margem">
+              <p>
+                [2007 – 2012]<br>
+                <a href="https://www.linkedin.com/in/taisadiasl/overlay/Education/740213902/treasury/?profileId=ACoAADZU9_IBpXgjfXOYH3EFd0Pks8IdEp_6zPM" target="_blank" rel="noopener noreferrer" class="link-white">Licenciatura em Educação Artística com Habilitação em Música</a><br>
+                Faculdade Santa Marcelina - FASM
+              </p>
+            </li>
+          </ol>
+        </div>
+        <section class="sub-section">
+          <h3 class="margin-bottom-titulo toUpperCase" data-i18n="extraTitle">Formação Complementar</h3>
+          <a href="https://www.linkedin.com/posts/taisadiasl_toda-grande-caminhada-come%C3%A7a-com-um-simples-activity-7251631268491079682-WfS7?utm_source=share&utm_medium=member_desktop&rcm=ACoAADZU9_IBpXgjfXOYH3EFd0Pks8IdEp_6zPM" target="_blank" rel="noopener noreferrer" class="link-white">
+            <p class="margem-paragrafo">Introdução ao Teste de Software - Júlio de Lima</p>
+          </a> 
+
+          <a href="https://lnkd.in/p/eezHMAyy" target="_blank" rel="noopener noreferrer" class="link-white">
+            <p class="margem-paragrafo">Mentoria em Testes de Software 2.0 - Júlio de Lima</p>
+          </a>  
+
+          <a href="https://www.linkedin.com/in/taisadiasl/overlay/Certifications/824129080/treasury/?profileId=ACoAADZU9_IBpXgjfXOYH3EFd0Pks8IdEp_6zPM" target="_blank" rel="noopener noreferrer" class="link-white">
+            <p  class="margem-paragrafo">Programador de Informática (nível 4) - IEFP</p>
+          </a>
+
+          <a href="https://www.linkedin.com/in/taisadiasl/overlay/Certifications/867812402/treasury/?profileId=ACoAADZU9_IBpXgjfXOYH3EFd0Pks8IdEp_6zPM" target="_blank" rel="noopener noreferrer" class="link-white">
+            <p  class="margem-paragrafo">Bootcamp de Desenvolvimento Web - CodeMaster</p>
+          </a>
+
+          <a href="https://www.linkedin.com/in/taisadiasl/overlay/Certifications/1531123037/treasury/?profileId=ACoAADZU9_IBpXgjfXOYH3EFd0Pks8IdEp_6zPM" target="_blank" rel="noopener noreferrer" class="link-white">
+            <p class="margem-paragrafo">JavaScript I - Fundamentos</p>
+          </a>
+
+          <a href="https://www.linkedin.com/in/taisadiasl/overlay/Certifications/745309846/treasury/?profileId=ACoAADZU9_IBpXgjfXOYH3EFd0Pks8IdEp_6zPM" target="_blank" rel="noopener noreferrer" class="link-white">
+            <p class="margem-paragrafo">HTML5 - OneBitCode</p>
+          </a>
+
+
+          <p class="margem-paragrafo">CSS3 - OneBitCode</p>
+        </section>
+        
+        <section class="sub-section">
+          <h3 class="margin-bottom-titulo toUpperCase" data-i18n="languagesTitle">Idiomas</h3>
+          <table border="1" id="tbl-idiomas">
+            <thead>
+              <tr>
+                <th></th>
+                <th data-i18n="basicLevel">Básico</th>
+                <th data-i18n="intermediateLevel">Intermed.</th>
+                <th data-i18n="fluentLevel">Fluente</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th data-i18n="portuguese">Português</th>
+                <td></td>
+                <td></td>
+                <td class="destaque">C2</td>
+              </tr>
+              <tr>
+                <th data-i18n="english">Inglês</th>
+                <td></td>
+                <td class="destaque">B1</td>
+                <td></td>
+              </tr>
+              <tr>
+                <th data-i18n="french">Francês</th>
+                <td class="destaque">A2</td>
+                <td></td>
+                <td></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </div>
+    </section>
+
+    
+    <section id="hobbies" class="container layout-duas-colunas">
+      <article>
+        <h2 class="toUpperCase">Hobbies</h2>
+        <p>
+          Eu gosto muito de ouvir música, assistir a filmes, séries e documentários, ler, viajar, criar coisas, mas, sem dúvida, o meu hobby favorito é andar de patins. Para mim, é uma daquelas coisas que proporciona uma sensação incrível de liberdade, mas com os pés bem firmes no chão.
+        </p>
+        <p>
+          Eu <span>amo animais</span> e <span>aprendi com os meus pais</span>! Minha mãe não podia ver um animal em apuros que ela ajudava. Foi assim que começou a resgatar e doar.
+        </p>
+        <p>
+          Esta foto, de meados dos anos 90, representa duas das minhas maiores paixões: <span>patins</span> e <span>animais</span>. Agora há também a <span>QA</span>!👩🏾‍💻
+        </p>
+      </article>
+      <img src="assets/img/taisPqna.jpg" alt="Foto de Taís Dias a sorrir e andar de patins, ao lado de um cão de porte médio." class="imagens-tais">
+    </section>
+
+
+    <section class="full-bg-blue">
+      <section id="contactos" class="container container-contactos">
+        <h2 class="toUpperCase">Contactos</h2>
+        <h3 class="margin-top-bottom">Fale comigo diretamente pelas opções abaixo 👇🏾</h3>
+        <div class="flex flex-center gap-20 contact-actions">
+          <figure>
+            <a href="https://github.com/tai-diasl?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="Abrir o GitHub Taís Dias">
+              <img src="assets/img/redesSociais/github.png" alt="Ícone do GitHub" class="icone-contactos">
+            </a>
+          </figure>
+          <figure>
+            <a href="https://www.linkedin.com/in/taisadiasl/" target="_blank" rel="noopener noreferrer" aria-label="Abrir o LinkedIn para Taís Dias">
+              <img src="assets/img/redesSociais/linkedin.png" alt="Ícone do LinkedIn" class="icone-contactos">
+            </a>
+          </figure>
+          <a id="contact-cv-link" class="contact-cv-link" href="assets/TaisDias-CV-PT.pdf" download="TaisDias_CV_PT" aria-label="Descarregar currículo em português"><span>CV</span></a>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  
+  <footer>
+    <p class="texto-gradient">
+      &copy; Made with <span class="heart">♡</span> by Taís Dias<br>2026 
+    </p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,604 @@
+/* =========================================================
+   1. Variáveis e configurações globais
+   ========================================================= */
+:root {
+  --bg-claro: rgb(239, 242, 251);
+  --bg-escuro: rgb(63, 78, 122);
+  --texto-claro: #ffffff;
+  --texto-escuro: #1e293b;
+  --linear-roxa: #767dda;
+  --linear-rosa: rgb(255, 0, 187);
+  --borda-roxa: #767dda;
+  --borda-dourada: rgb(196, 168, 31);
+  --content-width: 1100px;
+  --space: clamp(1rem, 3vw, 2rem);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  line-height: 1.6;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  overflow-x: hidden;
+  background: var(--bg-claro);
+  color: var(--texto-escuro);
+  font-size: 1rem;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #ff1493;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+/* =========================================================
+   2. Cabeçalho e navegação
+   ========================================================= */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 0.65rem 1.25rem;
+  background: var(--bg-escuro);
+  color: var(--texto-claro);
+  box-shadow: 0 2px 8px #0002;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.brand {
+  padding: 0;
+  background: none;
+  border-radius: 0;
+  color: var(--texto-claro);
+  font-size: 1.3rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+ 
+.qa-brand {
+  color: rgb(255, 20, 147);
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.6rem, 1.5vw, 1.4rem);
+  list-style: none;
+}
+
+.menu a {
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.nav-color {
+  color: var(--texto-claro);
+  font-size: 1rem;
+  font-weight: 650;
+  transition: color 0.25s;
+}
+
+.nav-color:hover,
+.nav-color:focus-visible {
+  color: rgb(255, 20, 147);
+}
+
+.menu figure {
+  margin: 0;
+}
+
+.icone-redesSociais {
+  width: 25px;
+  height: auto;
+  vertical-align: middle;
+}
+
+.btn-link,
+.btn {
+  width: fit-content;
+  padding: 6px 15px;
+  border: 0;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #081d3d;
+  box-shadow: 1px 1px 1px #1e293b;
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-link:hover,
+.btn:hover,
+.language-toggle:hover {
+  background: var(--bg-escuro);
+  color: var(--texto-claro);
+}
+
+.menu-toggle {
+  display: none;
+  padding: 0.2rem 0.6rem;
+  border: 1px solid var(--texto-claro);
+  border-radius: 8px;
+  background: none;
+  color: var(--texto-claro);
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* =========================================================
+   3. Estrutura, secções e tipografia
+   ========================================================= */
+.container {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: clamp(1.5rem, 4vw, 3rem) 1rem;
+}
+
+.layout-duas-colunas {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3rem);
+}
+
+.layout-duas-colunas img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+}
+
+/* Fotografias da Taís: acabamento recuperado do design original. */
+.imagens-tais {
+  border-radius: 40px;
+  box-shadow: 1px 1px 10px 1px #313131;
+}
+
+.layout-duas-colunas article {
+  flex: 1;
+  text-align: center;
+}
+
+h1,
+h2 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  letter-spacing: 3px;
+}
+
+h3 {
+  margin-bottom: 0.65rem;
+  font-size: 1.17rem;
+  letter-spacing: 3px;
+}
+
+p,
+li,
+figcaption,
+td,
+th {
+  font-size: 1rem;
+}
+
+p {
+  margin: 0.65rem 0;
+}
+
+.qa {
+  background: linear-gradient(90deg, var(--linear-roxa), var(--linear-rosa));
+  background-clip: text;
+  color: transparent;
+  font-size: 1.3rem;
+  letter-spacing: 2px;
+}
+
+.full-bg-blue {
+  padding: 2rem 0;
+  background: var(--bg-escuro);
+  color: var(--texto-claro);
+}
+
+.toUpperCase {
+  text-transform: uppercase;
+}
+
+/* =========================================================
+   4. Classes utilitárias
+   ========================================================= */
+.flex {
+  display: flex;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gap-20 {
+  gap: 20px;
+}
+
+.list-none {
+  list-style: none;
+}
+
+.link-none {
+  text-decoration: none;
+}
+
+.link-color {
+  color: var(--texto-escuro);
+  transition: color 0.2s;
+}
+
+.link-color:hover{
+  color: rgb(255, 20, 147);
+}
+
+.link-white {
+  color: var(--texto-claro);
+}
+
+.sub-section {
+  margin-bottom: 2rem;
+}
+
+.lista-margem {
+  margin: 0 0 1rem 2rem;
+}
+
+.margem-paragrafo {
+  margin-left: 2rem;
+}
+
+.margin-bottom-titulo {
+  margin-bottom: 0.5rem;
+}
+
+.margin-top-bottom {
+  margin: 1.5rem 0 0.75rem;
+}
+
+/* =========================================================
+   5. Projectos
+   ========================================================= */
+.projects-list {
+  align-items: flex-start;
+  justify-content: center;
+  text-align: center;
+}
+
+.projects-list > a {
+  display: block;
+  flex: 0 1 450px;
+  text-align: center;
+}
+
+.projects-list figure {
+  width: 100%;
+  text-align: center;
+}
+
+.projects-list figcaption {
+  padding: 0.6rem 0.25rem;
+  font-size: 1rem;
+}
+
+.img-projectos {
+  width: 450px;
+  max-width: 100%;
+  height: 300px;
+  border: 5px inset var(--borda-dourada);
+  object-fit: cover;
+  transition: border 0.3s;
+}
+
+.img-projectos:hover {
+  border: 10px outset var(--borda-dourada);
+}
+
+figure {
+  margin: 0;
+}
+
+figcaption {
+  padding: 0.5rem 0;
+}
+
+/* =========================================================
+   6. Habilidades
+   ========================================================= */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.skill-card {
+  padding: 1.2rem;
+  border-radius: 18px;
+  background: var(--bg-claro);
+  color: var(--texto-escuro);
+  box-shadow: 0 4px 12px #0002;
+  transition: transform 0.2s;
+}
+
+.skill-card:hover {
+  transform: translateY(-4px);
+}
+
+.skill-card h3 {
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--borda-roxa);
+}
+
+.skill-card ul {
+  padding: 0;
+  list-style: none;
+}
+
+.skill-card li {
+  margin: 0.45rem 0;
+  padding: 0.25rem 0;
+  border-radius: 8px;
+  font-size: 1rem;
+  line-height: 1.6;
+  list-style: none;
+  transition: background 0.2s, color 0.2s;
+}
+
+.skill-card li:hover {
+  background: linear-gradient(90deg, var(--linear-roxa), var(--linear-rosa));
+  color: var(--texto-claro);
+  padding-left: 0.5rem;
+}
+
+/* =========================================================
+   7. Tabelas, contactos e rodapé
+   ========================================================= */
+#tbl-idiomas {
+  margin: auto;
+  border: 3px solid var(--borda-roxa);
+  color: var(--texto-escuro);
+  text-align: center;
+}
+
+td,
+th,
+tr {
+  padding: 0 5px;
+  background: var(--bg-claro);
+}
+
+.destaque {
+  font-weight: bold;
+}
+
+.container-contactos {
+  margin: 2.5rem auto;
+  padding: 2rem 1rem;
+  border: 8px inset var(--borda-dourada);
+  background: var(--bg-claro);
+  color: var(--texto-escuro);
+  text-align: center;
+  transition: border-color 0.3s;
+}
+
+.icone-contactos {
+  width: 40px;
+  height: auto;
+}
+
+footer {
+  padding: 0.7rem;
+  background: #081d3d;
+  color: var(--texto-claro);
+  text-align: center;
+}
+
+.texto-gradient {
+  background: linear-gradient(90deg, var(--linear-roxa), var(--linear-rosa));
+  background-clip: text;
+  color: transparent;
+}
+
+.heart:hover {
+  color: red;
+}
+
+/* =========================================================
+   8. Responsividade
+   ========================================================= */
+@media (max-width: 1050px) {
+  .menu {
+    gap: 0.7rem;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .menu {
+    position: absolute;
+    top: 100%;
+    right: 1rem;
+    left: 1rem;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.85rem;
+    max-height: 80vh;
+    overflow: auto;
+    padding: 1.25rem;
+    border-radius: 0 0 14px 14px;
+    background: var(--bg-escuro);
+    box-shadow: 0 6px 18px #0003;
+  }
+
+  .menu.active {
+    display: flex;
+  }
+
+  .menu li {
+    text-align: center;
+  }
+
+  .layout-duas-colunas {
+    flex-direction: column;
+  }
+
+  .layout-duas-colunas article {
+    text-align: center;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    padding: 1.25rem 0.9rem;
+  }
+
+  .img-projectos {
+    width: 100%;
+    height: auto;
+    max-height: 300px;
+  }
+
+  .brand {
+    font-size: 1.2rem;
+  }
+
+  .container-contactos {
+    margin: 1.5rem auto;
+    padding: 1.5rem 0.9rem;
+  }
+}
+
+
+/* Botão de download do CV na secção de contactos */
+.contact-cv-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0.35rem 0.9rem;
+  border: 2px solid var(--borda-roxa);
+  border-radius: 8px;
+  background: var(--bg-escuro);
+  color: var(--texto-claro);
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.25s, color 0.25s, transform 0.25s;
+}
+
+.contact-cv-link:hover,
+.contact-cv-link:focus-visible {
+  background: linear-gradient(90deg, var(--linear-roxa), var(--linear-rosa));
+  color: var(--texto-claro);
+  transform: translateY(-2px);
+}
+
+.language-toggle {
+  min-width: 2.8rem;
+  min-height: 40px;
+  padding: 0.25rem 0.55rem;
+  font-size: 1.35rem;
+  line-height: 1;
+}
+
+/* Ajustes finais: idiomas e link CV */
+.language-toggle { min-width: 40px; min-height: 40px; padding: 4px; display: inline-flex; align-items: center; justify-content: center; }
+.language-toggle img { display: block; width: 28px; height: 18px; object-fit: cover; border-radius: 2px; }
+.contact-cv-link { display: inline-flex; align-items: center; justify-content: center; padding: 0; min-height: 40px; border: 0; border-radius: 0; background: transparent; color: var(--texto-escuro); font-size: 1rem; font-weight: bold; text-decoration: underline; box-shadow: none; transition: color .25s; }
+.contact-cv-link:hover, .contact-cv-link:focus-visible { background: transparent; color: var(--linear-roxa); transform: none; }
+
+/* Ajustes finais solicitados: seletor de idioma textual e CV circular */
+.language-toggle { background: transparent; border: 0; padding: 0; min-width: auto; min-height: auto; font: inherit; font-size: 1rem; color: inherit; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.language-toggle img { display: none; }
+.contact-cv-link { width: 40px; height: 40px; min-height: 40px; padding: 0; box-sizing: border-box; border: none; border-radius: 50%; background: var(--bg-escuro); color: var(--texto-claro); display: inline-flex; align-items: center; justify-content: center; gap: 1px; text-decoration: none; font-size: 0.75rem; font-weight: 700; box-shadow: none; }
+.contact-cv-link:hover, .contact-cv-link:focus-visible { background: var(--bg-escuro); color: var(--texto-claro); }
+.cv-download-icon { font-size: 1.15rem; line-height: 1; }
+
+/* Alinhamento final dos contactos */
+.contact-actions { align-items: center; }
+.contact-actions figure { margin: 0; padding: 0; display: flex; align-items: center; }
+.contact-actions > a.contact-cv-link { flex: 0 0 40px; margin: 0; }
+.contact-cv-link { gap: 2px; }
+
+/* Correção pontual: manter os três contactos alinhados na mesma linha */
+#contactos .contact-actions {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+}
+#contactos .contact-actions figure,
+#contactos .contact-actions > a.contact-cv-link {
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+#contactos .contact-actions figure a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+}
+#contactos .contact-actions .icone-contactos {
+  display: block;
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
